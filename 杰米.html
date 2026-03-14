@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jamie Li | Crypto Derivatives Research</title>
+<style>
+:root{
+--primary:#0a3d6e;
+--accent:#e11d48;
+--bg:#f1f5f9;
+--text:#0f172a;
+--muted:#64748b;
+}
+
+body{
+font-family:system-ui,-apple-system,sans-serif;
+margin:0;
+background:var(--bg);
+color:var(--text);
+line-height:1.7;
+}
+
+header{
+background:white;
+padding:20px 60px;
+box-shadow:0 4px 14px rgba(0,0,0,.06);
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-weight:700;
+font-size:18px;
+color:var(--primary);
+}
+
+nav a{
+margin-left:24px;
+text-decoration:none;
+color:var(--text);
+font-weight:500;
+}
+
+nav a:hover{color:var(--accent)}
+
+.hero{
+padding:100px 60px 80px 60px;
+max-width:1100px;
+margin:auto;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:10px;
+color:var(--primary);
+}
+
+.hero p{
+font-size:18px;
+color:var(--muted);
+max-width:700px;
+}
+
+.button{
+display:inline-block;
+margin-top:25px;
+padding:12px 22px;
+background:var(--primary);
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:14px;
+}
+
+.section{
+max-width:1100px;
+margin:auto;
+padding:70px 60px;
+}
+
+.section h2{
+color:var(--primary);
+margin-bottom:30px;
+font-size:28px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:28px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,.05);
+}
+
+.card h3{
+margin-top:0;
+color:var(--primary);
+}
+
+ul{padding-left:20px}
+
+.blog-post{
+margin-bottom:18px;
+}
+
+.blog-post span{
+color:var(--muted);
+font-size:14px;
+}
+
+footer{
+text-align:center;
+padding:50px;
+background:white;
+color:var(--muted);
+margin-top:60px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Jamie Li</div>
+<nav>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
+<a href="#projects">Projects</a>
+<a href="#blog">Market Notes</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Crypto Derivatives Research</h1>
+<p>
+Researching Bitcoin options volatility, derivatives market structure, and quantitative strategies in digital asset markets.
+</p>
+<a class="button" href="#research">View Research</a>
+</section>
+
+<section class="section" id="about">
+<h2>About</h2>
+<div class="card">
+<p>
+I specialize in cryptocurrency derivatives research, with a focus on Bitcoin options volatility dynamics, short-term trading structures, and quantitative analysis.
+</p>
+
+<p>
+My research combines financial modeling, Python-based data analysis, and derivatives market structure insights. I am particularly interested in volatility regimes, options positioning, and macro-driven market events.
+</p>
+
+<p>
+Career goal: join a quantitative trading firm, crypto hedge fund, or digital asset investment team focusing on derivatives research.
+</p>
+</div>
+</section>
+
+<section class="section" id="experience">
+<h2>Experience</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Research Assistant</h3>
+<p style="color:#64748b">Asset Management Firm · Singapore</p>
+<p style="color:#64748b">2023 – Present</p>
+<ul>
+<li>Research digital asset markets and technology sector investments</li>
+<li>Analyze Bitcoin historical volatility and derivatives market data</li>
+<li>Support portfolio managers with data analysis and research reports</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Investment Banking Intern</h3>
+<p style="color:#64748b">International Bank · Singapore</p>
+<p style="color:#64748b">2021 – 2022</p>
+<ul>
+<li>Supported valuation models and industry research</li>
+<li>Assisted IPO and M&A deal preparation</li>
+<li>Prepared financial presentations and market data</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Risk Management Intern</h3>
+<p style="color:#64748b">Commercial Bank · Singapore</p>
+<p style="color:#64748b">2020</p>
+<ul>
+<li>Assisted credit risk analysis</li>
+<li>Supported internal stress testing and reporting</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="research">
+<h2>Research</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Bitcoin Options Volatility</h3>
+<ul>
+<li>Study BTC implied volatility behavior across market regimes</li>
+<li>Analyze volatility spikes around macro events</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Short-Term Options Structures</h3>
+<ul>
+<li>Research straddle and strangle positioning in short-dated options</li>
+<li>Observe volatility compression and expansion patterns</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Derivatives Market Structure</h3>
+<ul>
+<li>Analyze liquidity flows between futures and options markets</li>
+<li>Study positioning signals and volatility risk premium</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Options Backtesting Framework</h3>
+<p>
+Python-based scripts to test basic derivatives strategies using historical price and volatility data.
+</p>
+</div>
+
+<div class="card">
+<h3>Options Pricing Toolkit</h3>
+<p>
+Implemented Black‑Scholes pricing model and Greeks calculations for research and educational use.
+</p>
+</div>
+
+<div class="card">
+<h3>Volatility Data Analysis</h3>
+<p>
+Research project analyzing implied volatility trends in Bitcoin derivatives markets.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="blog">
+<h2>Market Notes</h2>
+
+<div class="card">
+
+<div class="blog-post">
+<strong>Bitcoin Volatility Around Macro Events</strong>
+<br>
+<span>Research Note</span>
+</div>
+
+<div class="blog-post">
+<strong>Short‑Term Options Positioning in BTC Markets</strong>
+<br>
+<span>Market Observation</span>
+</div>
+
+<div class="blog-post">
+<strong>Understanding Volatility Risk Premium in Crypto</strong>
+<br>
+<span>Derivatives Analysis</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: jamie.lina@protonmail.com</p>
+<p>LinkedIn: linkedin.com/in/jamielina</p>
+<p>Location: Singapore</p>
+</div>
+</section>
+
+<footer>
+© 2026 Jamie Li · Crypto Derivatives Research
+</footer>
+
+</body>
+</html>
